@@ -1,6 +1,6 @@
 General API that you need to work with that project. 
 
-``` #include <Sentry/Sentry.h> ```
+``` #include <Sentry.h> ```
 
 After that please take notice of class: ```FSentryManager```
 That the only class you need to access base functions of sending events.
