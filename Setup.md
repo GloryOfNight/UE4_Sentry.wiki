@@ -14,10 +14,10 @@ Go to: Edit -> Plugin -> Analytics -> Make sure Sentry is enabled
 After that:
 Go to: Edit -> Project Settings -> Plugins (category) -> Sentry
 
-Now you need to set your DSN, you can copy it from here:
-Sentry Project -> Settings icon (on the right top) -> Client Keys (DSN) -> Copy DSN Key (first, at the top)
+Now you need to set your DSN, you can copy it from [sentry.io](https://sentry.io/):
+On Website -> Sentry Project -> Settings icon (on the right top) -> Client Keys (DSN) -> Copy DSN Key (first, at the top)
 
-Paste DSN key into DSN settings. 
+Go back to Unreal and paste DSN key into DSN setting. 
 
 On top right of project settings -> Set as Default -> Yes
 
