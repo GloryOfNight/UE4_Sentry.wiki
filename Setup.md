@@ -24,3 +24,5 @@ Go back to Unreal and paste DSN key into DSN setting.
 On top right of project settings -> Set as Default -> Yes
 
 Done! Now Sentry plugin configured with your Sentry project.
+
+Next: [Setup CPP](https://github.com/GloryOfNight/UE4_Sentry/wiki/Cpp-API-Prerequisites)
