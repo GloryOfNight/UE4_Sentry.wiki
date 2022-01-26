@@ -11,4 +11,6 @@ You need to add "Sentry" module as your project dependency. That means your line
 > PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "Sentry" }); 
 ``` don't forget place comma before writing "Sentry" ```
 
-After that, build your project and make sure everything is compiled ok. If its not, try to make a nice cup of tea before returning to PC and realizing that you forgot place comma that I just said you should. 
+After that, build your project and make sure everything is compiled ok.
+
+Now you can do: #include <Sentry.h> into your files. 
