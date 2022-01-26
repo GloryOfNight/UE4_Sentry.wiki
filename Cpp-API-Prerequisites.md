@@ -13,4 +13,6 @@ You need to add "Sentry" module as your project dependency. That means your line
 
 After that, build your project and make sure everything is compiled ok.
 
-Now you can do: #include <Sentry.h> into your files. 
+Now you can start using plugin API.
+
+Next: [API Reference](https://github.com/GloryOfNight/UE4_Sentry/wiki/Cpp-API) 
